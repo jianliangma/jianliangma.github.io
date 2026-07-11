@@ -10,6 +10,7 @@
     <title>马建良 | Academic Homepage</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
     <header class="masthead">
       <div class="masthead-inner">
@@ -47,8 +48,8 @@
             感知定位、控制算法、规划算法部署与系统调试。
           </p>
           <p>
-            目前参与青年科学基金项目“基于认知的非合作目标自主绕飞观测与 3D 高效建模研究”，并围绕多模态概率
-            无人机轨迹预测开展研究。
+            目前参与国家自然科学基金青年科学基金项目“基于认知的非合作目标自主绕飞观测与 3D 高效建模研究”，
+            并围绕多模态概率无人机轨迹预测开展研究。
           </p>
         </section>
 
@@ -64,13 +65,17 @@
 
         <section id="publications">
           <h2>Publications & Awards</h2>
+
           <div class="entry">
             <p>
               <strong>Ma Jianliang</strong>, Zhang Lele*, Huo Lizhi, et al.
-              <span class="paper-title">TMM: Trajectory Mapping Model Framework for Multi-Modal Probabilistic UAV Motion Prediction.</span>
+              <span class="paper-title">
+                TMM: Trajectory Mapping Model Framework for Multi-Modal Probabilistic UAV Motion Prediction.
+              </span>
               IEEE Robotics and Automation Letters (RA-L), 二审中。
             </p>
           </div>
+
           <div class="entry">
             <p>
               王勇, <strong>马建良</strong>, 吴禹平, 等.
@@ -78,6 +83,7 @@
               哈尔滨工业大学学报, 2025, 57(12): 210-218.
             </p>
           </div>
+
           <div class="entry">
             <p>“智驭空天”第十一届中国研究生未来飞行器创新大赛国家三等奖，队长。</p>
           </div>
@@ -85,12 +91,13 @@
 
         <section id="projects">
           <h2>Selected Projects</h2>
+
           <div class="entry">
             <h3>多模态概率无人机轨迹预测</h3>
             <p class="meta">算法开发 · 2025.03 - 2025.11</p>
             <p>
               <strong>项目简介：</strong>针对复杂三维环境下无人机轨迹预测难题，提出 TMM 轨迹映射模型框架，
-              实现拓扑约束与非约束场景下的高精度轨迹预测，并满足机载端实时推理需求。
+              实现不同拓扑场景下的高精度轨迹预测，并满足机载端实时推理的需求。
             </p>
             <ul class="project-details">
               <li><strong>硬件搭建：</strong>搭载 Livox MID-360 激光雷达与 NXT-PX4 飞控的四旋翼无人机平台。</li>
@@ -98,29 +105,32 @@
               <li><strong>感知与定位：</strong>基于 Fast-LIO2 实现无人机定位与轨迹真值采集，为预测模型训练与评估提供数据支持。</li>
               <li>
                 <strong>轨迹预测算法：</strong>基于 Fréchet 距离构建轨迹相似性映射，结合 Mixer-MDN 与归一化模块，
-                实现拓扑约束与非约束环境下的高精度、多模态无人机轨迹预测。
+                实现拓扑受约束与无拓扑约束环境下的高精度、多模态无人机轨迹预测。
               </li>
             </ul>
             <p class="project-result">
               <strong>成果：</strong>Ma Jianliang, Zhang Lele*, Huo Lizhi, et al.
-              <span class="paper-title">TMM: Trajectory Mapping Model Framework for Multi-Modal Probabilistic UAV Motion Prediction.</span>
+              <span class="paper-title">
+                TMM: Trajectory Mapping Model Framework for Multi-Modal Probabilistic UAV Motion Prediction.
+              </span>
               IEEE Robotics and Automation Letters (RA-L), 二审中。
             </p>
-            
+
             <figure class="project-media">
               <img src="assets/SUFT1_absolute_bar.svg" alt="TMM 轨迹预测演示" loading="lazy" />
-              <figcaption>TMM 轨迹预测在复杂三维环境中的推理效果（含噪声）。</figcaption>
+              <figcaption>TMM 轨迹预测在复杂三维环境中的推理效果（含噪声）</figcaption>
             </figure>
-           
           </div>
 
           <div class="entry">
             <h3>面向未来智能作战的异构无人机集群自主协同系统</h3>
             <p class="meta">算法设计 · 2025.04 - 2025.09</p>
+
             <p>
               <strong>项目简介：</strong>面向复杂任务场景下的异构无人机集群自主协同需求，构建集多机协同感知、
               态势分析、任务分配、路径规划、目标跟踪与三维重建于一体的无人机集群自主协同系统。
             </p>
+
             <ul class="project-details">
               <li>
                 <strong>协同规划：</strong>负责面向多任务的异构无人机协同规划模块设计，实现观察无人机、
@@ -129,49 +139,64 @@
               <li>
                 <strong>绕飞观测：</strong>负责建模无人机单机/多机绕飞规划算法设计，生成满足目标观测与三维重建需求的可执行绕飞轨迹。
               </li>
-              <li><strong>三维重建：</strong>参与基于 3D Gaussian 表示的稠密三维重建方法设计，实现目标区域的高效三维建模。</li>
-            </ul>
-            <p class="project-result">
-              <strong>成果：</strong>“智驭空天”第十一届中国研究生未来飞行器创新大赛国家三等奖，队长。
-            </p>
-            <figure class="project-media">
-              <img src="assets/异构集群.gif" alt="" loading="lazy" />
-              <figcaption>动态追踪效果</figcaption>
-            </figure>
-          </div>
-
-          <div class="entry">
-            <h3>非合作目标自主绕飞观测与 3D 建模</h3>
-            <p class="meta">算法开发 · 2024.09 - 至今</p>
-            <p>
-              <strong>项目简介：</strong>为面向非合作动态目标的自主绕飞观测与三维重建任务，针对目标高动态性、
-              环境复杂性及观测完整性要求，研究无人机自主避障、目标跟踪、绕飞规划与高效 3D 建模方法。
-            </p>
-            <ul class="project-details">
-              <li><strong>算法部署：</strong>负责无人机控制算法设计及相关规划算法在机载平台上的部署与调试。</li>
-              <li><strong>目标感知：</strong>基于 YOLO 目标检测获取目标 BBox 信息，并利用目标框尺度与位置反馈支撑后续观测规划。</li>
               <li>
-                <strong>运动规划与控制：</strong>前端采用自主设计的双向高斯采样 RRT 进行路径搜索，后端结合级联
-                PID-MPC 控制框架与 BBox 反馈误差，实现动态障碍物避障、目标环绕观测及无人机可执行轨迹生成。
+                <strong>三维重建：</strong>参与基于 3D Gaussian 表示的稠密三维重建方法设计，实现目标区域的高效三维建模。
               </li>
             </ul>
-            <p class="project-result">
-              <strong>成果：</strong>王勇, 马建良, 吴禹平, 等.
-              <span class="paper-title">对抗环境下多无人机轨迹规划与动态三维重建</span>.
-              哈尔滨工业大学学报, 2025, 57(12): 210-218. 
-            </p>
-            <figure class="project-media">
-              <img src="assets/track1.gif" alt="" loading="lazy" />
-              <figcaption>动态追踪效果</figcaption>
-            </figure>
+
+            <div class="project-result">
+              <strong>成果：</strong>
+              <ul class="result-list">
+                <li>“智驭空天”第十一届中国研究生未来飞行器创新大赛国家三等奖，队长。</li>
+                <li>
+                  王勇, <strong>马建良</strong>, 吴禹平, 等.
+                  <span class="paper-title">对抗环境下多无人机轨迹规划与动态三维重建</span>.
+                  哈尔滨工业大学学报, 2025, 57(12): 210-218.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-media-row">
+              <figure class="project-media">
+                <img src="assets/1.gif" alt="室内避障效果" loading="lazy" />
+                <figcaption>室内避障效果</figcaption>
+              </figure>
+
+              <figure class="project-media">
+                <img src="assets/2.gif" alt="室外避障效果" loading="lazy" />
+                <figcaption>室外避障效果</figcaption>
+              </figure>
+
+              <figure class="project-media">
+                <img src="assets/3.gif" alt="无人机环绕目标效果" loading="lazy" />
+                <figcaption>无人机环绕目标效果</figcaption>
+              </figure>
+            </div>
+
+            <div class="project-media-row">
+              <figure class="project-media">
+                <img src="assets/track1.gif" alt="动态追踪效果" loading="lazy" />
+                <figcaption>动态追踪效果</figcaption>
+              </figure>
+
+              <figure class="project-media">
+                <img src="assets/4.gif" alt="集群避障与环绕观测" loading="lazy" />
+                <figcaption>集群避障与环绕观测</figcaption>
+              </figure>
+
+              <figure class="project-media">
+                <img src="assets/5.gif" alt="三维重建效果" loading="lazy" />
+                <figcaption>三维重建效果</figcaption>
+              </figure>
+            </div>
           </div>
 
           <div class="entry">
-            <h3>基于强化学习的目标无人机环绕观测与三维重建系统</h3>
+            <h3>基于强化学习的无人机目标跟踪、环绕观测与三维重建系统</h3>
             <p class="meta">毕业设计 · 强化学习算法设计 · 2025.12 至今</p>
             <p>
               <strong>项目简介：</strong>面向复杂动态环境下无人机自主观测与三维重建需求，
-              构建基于强化学习的目标无人机自主跟踪、避障与环绕观测系统，使无人机能够在存在静态障碍物
+              构建基于强化学习的无人机自主跟踪、避障与环绕观测系统，使无人机能够在存在静态障碍物
               与动态障碍物的场景中稳定追踪目标，并完成目标区域的环绕观测与三维重建。
             </p>
             <ul class="project-details">
@@ -184,7 +209,7 @@
                 训练无人机在目标运动和障碍物干扰条件下保持安全距离并完成连续跟踪。
               </li>
               <li>
-                <strong>环绕观测：</strong>设计目标无人机环绕观测策略，使无人机在追踪目标的同时保持期望观测距离，
+                <strong>环绕观测：</strong>设计无人机目标环绕观测策略，使无人机在追踪目标的同时保持期望观测距离，
                 生成满足三维重建需求的多视角观测轨迹。
               </li>
               <li>
@@ -193,16 +218,30 @@
               </li>
             </ul>
 
-            <!-- <p class="project-result">
-              <strong>成果：</strong>完成基于强化学习的目标无人机自主跟踪、环绕观测与三维重建毕业设计项目。
-            </p> -->
-
             <div class="project-media-grid">
               <figure class="project-media">
                 <img src="assets/强化学习.gif" alt="强化学习无人机动态避障与目标追踪演示" loading="lazy" />
-                <figcaption>训练效果。</figcaption>
+                <figcaption>训练效果</figcaption>
               </figure>
             </div>
+
+            <figure class="project-media-group">
+              <div class="project-media-row">
+                <div class="project-media">
+                  <img src="assets/RL1.gif" alt="动态目标追踪效果" loading="lazy" />
+                </div>
+
+                <div class="project-media">
+                  <img src="assets/RL2.gif" alt="动态目标追踪效果" loading="lazy" />
+                </div>
+
+                <div class="project-media">
+                  <img src="assets/RL3.gif" alt="动态目标追踪效果" loading="lazy" />
+                </div>
+              </div>
+
+              <figcaption>动态目标追踪效果</figcaption>
+            </figure>
           </div>
         </section>
 
@@ -213,6 +252,7 @@
             <p class="meta">控制工程，硕士 · 2024.09 - 2027.06</p>
             <p>主修课程：人工智能、无人飞行器自主系统概论、强化学习的数学原理、智能无人车辆技术。</p>
           </div>
+
           <div class="entry">
             <h3>哈尔滨工业大学（威海）</h3>
             <p class="meta">自动化，本科 · 2020.09 - 2024.06</p>
